@@ -1,5 +1,7 @@
 # AI 应用与业务落地｜个人作品集
 
+> 个人 AI 辅助开发实践项目，展示数据为模拟数据，非企业官方产品。
+
 聚焦酒店一线业务与零售内容流程。案例展示业务规则、产品决策、AI 协作实现与验证边界。
 
 [浏览作品集网站](https://wangai-199.github.io/ai-project-portfolio/) · [业务流程图与验证说明](docs/cases.md) · [Python 规则示例](examples/shift_validation.py)
